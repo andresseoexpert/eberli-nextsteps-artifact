@@ -62,18 +62,20 @@ tbody tr:last-child td{border-bottom:0}
 .door.rec{border-color:var(--soft-line);border-left:4px solid var(--base)}
 .door ol{margin:14px 0 0;padding-left:20px}
 .door li{margin-bottom:8px}
-.on-ink{background:var(--ink);color:var(--bg);border-radius:10px;border-top:4px solid var(--fox);padding:44px 40px}
+.on-ink{position:relative;overflow:hidden;background:radial-gradient(520px 240px at 100% 0%,rgba(240,45,110,.16),transparent 70%),radial-gradient(560px 280px at 0% 100%,rgba(0,85,252,.26),transparent 70%),var(--ink);color:var(--bg);border-radius:10px;padding:48px 40px 44px}
+.on-ink::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--base) 0%,var(--mid) 45%,var(--fox) 100%)}
+.on-ink>*{position:relative}
 .on-ink h2{color:#fff}
 .on-ink .muted,.on-ink .num{color:var(--ink-muted)}
-.on-ink .num{color:var(--fox-light);font-weight:600}
+.on-ink .num{color:var(--mid);font-weight:600}
 .on-ink ol{padding-left:20px;margin:0 0 30px}
 .on-ink li{margin-bottom:10px}
-.on-ink li::marker{color:var(--fox-light);font-weight:700}
-.on-ink li b{color:var(--fox-light)}
-.on-ink .close{margin:0;padding-left:16px;border-left:3px solid var(--fox);color:var(--ink-muted);font-size:15px;line-height:1.6}
+.on-ink li::marker{color:var(--mid);font-weight:700}
+.on-ink li b{color:#fff;text-decoration:underline;text-decoration-color:var(--fox);text-decoration-thickness:2px;text-underline-offset:4px}
+.on-ink .close{margin:0;padding-left:16px;border-left:3px solid var(--fox);border-image:linear-gradient(180deg,var(--mid),var(--fox)) 1;color:var(--ink-muted);font-size:15px;line-height:1.6}
 footer{margin-top:96px}
 footer .who{font:600 14px/1.4 var(--display);color:var(--ink)}
-@media(max-width:640px){.wrap{padding:40px 18px 64px}.sec{margin-bottom:56px}.on-ink{padding:32px 22px}.top{margin-bottom:36px}}
+@media(max-width:640px){.wrap{padding:40px 18px 64px}.sec{margin-bottom:56px}.on-ink{padding:36px 22px 32px}.top{margin-bottom:36px}}
 @media print{.on-ink{-webkit-print-color-adjust:exact;print-color-adjust:exact}.table-wrap,.callout,.door{break-inside:avoid}}
 </style>
 </head>
